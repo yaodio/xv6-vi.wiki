@@ -9,3 +9,5 @@
 我们保留了原始项目中的文件结构，并将 vi 相关的代码放在 ``./vi`` 文件夹下以便查阅。
 
 在本 wiki 中，我们将对 xv6 及 xv6-vi 做一些简单的介绍。
+
+- [Debug xv6 with CLion](https://github.com/yaodio/xv6-vi/wiki/Debug-xv6-with-CLion)

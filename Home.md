@@ -11,4 +11,4 @@
 在本 wiki 中，我们将对 xv6 及 xv6-vi 做一些简单的介绍。
 
 - [Debug xv6 with CLion](https://github.com/yaodio/xv6-vi/wiki/Debug-xv6-with-CLion)
-- [Develop-XV6-on-Windows-10-(WSL)](https://github.com/yaodio/xv6-vi/wiki/Develop-XV6-on-Windows-10-(WSL))
+- [Develop xv6 on Windows 10 (WSL)](https://github.com/yaodio/xv6-vi/wiki/Develop-xv6-on-Windows-10-(WSL))

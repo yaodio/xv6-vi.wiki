@@ -6,4 +6,4 @@
 
 以 MobaXterm + wsl2 为例，Win 10 上安装好后，在 wsl 里输入 ``export DISPLAY=`cat /etc/resolv.conf | grep nameserver | awk '{print $2}'`:0.0``。把这个变量输出出来你会看到类似 ``172.21.64.1:0.0`` 的值，这个 ip 就是你本机的 ip（wsl2 的 ip 是独立的，和本机不一样）。大概意思就是把屏幕变量 DISPLAY 设为你本机的屏幕。如果你嫌麻烦的话，可以把这行命令存成文件，要用的时候 source 一下。
 
-接着需要先打开 MobaXterm，然后就可以 ``make qemu`` 了。你会看到 qemu 的窗口弹出来，就像在 linux 桌面版一样。
+接着需要先打开 MobaXterm，然后就可以 ``make qemu`` 了。你会看到 qemu 的窗口弹出来，就像在 linux 桌面版一样。事实上有了 xserver，用云上的 linux 服务器也是基本一样的操作。
